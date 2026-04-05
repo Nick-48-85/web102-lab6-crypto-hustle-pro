@@ -1,10 +1,10 @@
-# Web Development Lab 5 - *Crypto Hustle Lite*
+# Web Development Lab 6 - *Crypto Hustle Pro*
 
 Submitted by: **Nicholas Campos**
 
 **Z Number: Z23649409**
 
-This web app displays a searchable list of 50+ cryptocurrencies including their icon, name, and live USD price fetched from the CryptoCompare API. It also features a sidebar with the latest cryptocurrency news articles.
+This web app extends Crypto Hustle Lite with multi-page routing powered by React Router. Users can click any cryptocurrency to view a dedicated detail page showing its description, algorithm, and a full data table. Each coin has its own unique URL, and a 30-day price history chart is displayed using Recharts.
 
 Time spent: **1** hours spent in total
 
@@ -12,21 +12,21 @@ Time spent: **1** hours spent in total
 
 The following **required** functionality is completed:
 
-- [x] **User can view a list of at least 30 cryptocurrencies, including the image, name, and price of the coin in US dollars**
-- [x] **User can search for a specific coin in the list of cryptocurrencies by symbol**
-- [x] **User can view a list of cryptocurrency news articles on a separate pane in the page**
+- [x] **User can click on a currency in the list to view more information about it, such as its description, algorithm type, and price history**
+- [x] **Each currency has a direct, unique link to its own page**
+- [x] **App uses `Link` to navigate to detailed views and make each coin clickable**
 
 ## Stretch Features
 
 The following **optional** features are implemented:
 
-- [x] User can view a list of cryptocurrency news articles on a separate pane in the page
+- [x] The site displays a graph of a currency's change in price over time
 
 ## Video Walkthrough
 
 Here's a walkthrough of implemented user stories:
 
-<img src='crypto_list.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='demo.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 GIF created with [ScreenToGif](https://www.screentogif.com/)
 
